@@ -1,0 +1,51 @@
+松柏 (Evergreen) - UI/UX 设计规范摘要
+1. 色彩系统 (Color Palette)
+颜色名称
+Hex 代码
+使用场景
+寓意
+Evergreen (主色)
+#059669
+按钮、图标、高亮文字
+生命力、健康、沉稳
+Warm White (背景)
+#FAFAF8
+全局背景
+纸张质感、护眼
+Ink Gray (文字)
+#1F2937
+主标题、正文
+清晰、高对比度
+Soft Gray (辅助)
+#9CA3AF
+次要信息、已完成项
+低干扰
+Alert Amber
+#D97706
+生活类提醒
+温暖的提示
+Care Red
+#DC2626
+药品/健康提醒
+醒目但不刺眼
+Family Blue
+#2563EB
+家人相关功能
+信任、科技
+2. 字体排印 (Typography)
+原则：大、粗、间距宽
+	•	主标题 (H1): 30px / Bold / 1.4 Line Height
+	•	次标题 (H2): 24px / Bold / 1.4 Line Height
+	•	正文/卡片内容: 18px / Medium / 1.6 Line Height (行距要宽，防止视线跳行)
+	•	辅助文字: 14px / Regular (绝不使用小于 14px 的字)
+3. 图标规范 (Iconography)
+	•	风格：填充面性图标 (Filled) 或 粗线条图标 (Stroke width > 2px)。
+	•	尺寸：点击热区不小于 48x48dp。
+	•	来源：Lucide React (当前原型使用) 或 专门定制的圆润风格图标。
+4. 声音与触感 (Sound & Haptics)
+	•	操作音：不要使用尖锐的“滴”声。使用木鱼声、水滴声等自然音效。
+	•	触感反馈：
+	•	语音输入开始/结束：短震动。
+	•	任务完成：轻快的双震动。
+	•	长按：重震动。
+
